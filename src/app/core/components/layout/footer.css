@@ -1,0 +1,23 @@
+:host { display: block; }
+
+.site-footer {
+  border-top: 1px solid #29313d;
+  background: #0d1219;
+  color: #8190a2;
+  font-size: 11px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1200px;
+  min-height: 41px;
+  margin: 0 auto;
+  padding: 9px 24px;
+}
+
+@media (max-width: 680px) {
+  .footer-inner { padding: 9px 12px; }
+}

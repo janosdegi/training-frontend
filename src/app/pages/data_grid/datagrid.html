@@ -1,0 +1,7 @@
+
+<button (click)="reload()">Refresh</button>
+
+
+@for (visitor of visitors(); track visitor.visitorNumber) {
+  <div>{{visitor.firstName}} {{visitor.lastName}}</div>
+}

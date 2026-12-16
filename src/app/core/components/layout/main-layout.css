@@ -1,0 +1,32 @@
+:host {
+  --shell-bg: #0b0f14;
+  --shell-accent: #579dff;
+  --shell-text: #c9d2dd;
+  --shell-border: #29313d;
+  display: block;
+  min-height: 100dvh;
+  color: var(--shell-text);
+  font-family: var(--font-ui, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  height: 100dvh;
+  min-height: 0;
+}
+
+.app-frame {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--shell-bg);
+}
+
+.app-content {
+  flex: 1 1 0;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+  overflow: auto;
+}
+
+/* The footer follows the content and stays at the bottom on short pages.
+   Do not use height: 100dvh here: it created the old footer gap. */
