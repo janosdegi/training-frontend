@@ -75,7 +75,6 @@ export class DataGridComponent {
           // Sikeres HTTP-válasz esetén kikapcsoljuk a loading állapotot.
           // A Visitor[] változatlanul továbbhalad a toSignal felé.
           tap(() => {
-            console.log('Visitors:', this.visitors);
             this.loading.set(false)
           }),
 
