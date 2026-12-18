@@ -1,0 +1,70 @@
+:host {
+  display: block;
+  padding: 24px;
+  color: #b9c3cf;
+  --accent: #579dff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  padding: 24px;
+  background: #121820;
+  border: 1px solid #29313d;
+  border-radius: 8px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+input:not([type="checkbox"]) {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  background: #111821;
+  border: 1px solid #29313d;
+  border-radius: 6px;
+  color: #d7dce4;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--accent);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+button {
+  padding: 10px 16px;
+  background: #14243a;
+  border: 1px solid #29476a;
+  border-radius: 6px;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1c3454;
+}
+
+pre {
+  font-size: 12px;
+  color: #798697;
+}
+
+input[type="checkbox"] {
+  align-self: flex-start;
+  width: auto;
+  margin-left: 0;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+}
